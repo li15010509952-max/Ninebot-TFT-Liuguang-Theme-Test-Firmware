@@ -1,70 +1,65 @@
-# 九号TFT流光主题仪表测试固件
+# 九号 TFT 流光主题仪表测试固件
 
-## 流光 V34 测试版
+> **流光 Liuguang · V 系列测试固件**
+>
+> 本分支用于 025C 仪表界面的内部迭代，当前版本为 **V34 预发行**。
 
-**未经实车测试。** 仅针对 025C，刷写存在失败及显示异常风险。
+> [!CAUTION]
+> **V34 未经实车测试，不建议直接用于日常骑行。** 截图来自运行对应固件的 QEMU 模拟器，输入数据为模拟值。刷写可能失败或出现显示异常，基于原厂固件也无法保证不会变砖。
+> Mz330 等无背光、四路控制的新款五寸仪表尚未完成适配验证，请先确认有可恢复的原厂系统包。
 
-- 新增胎压显示开关，默认开启，支持重启记忆。关闭后隐藏前后轮胎压和温度，保留原厂告警和顶部指示灯。
-- 在设备信息 → 仪表设置 → 胎压显示中选择，按下确认。
-- 沿用充电动画、功率字体及原厂故障提示。
+---
 
-[下载 V34 BIN](V34/Liuguang_025C_V34_QEMU_ONLY.bin) · [SHA256](V34/SHA256.txt)
+## 一、固件下载
 
-### V34 模拟器截图
+V34 固件放在 GitHub Releases 的 **Assets** 中。
 
-![胎压开启](V34/images/on.png)
+| 版本 | 状态 | 文件与说明 |
+| :-- | :-- | :-- |
+| **V34** | **Pre-release · 未经实车测试** | [发行说明](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v34) · [下载 BIN](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/v34/Liuguang_025C_V34_QEMU_ONLY.bin) · [SHA256](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/v34/SHA256.txt) |
+| V22 | 历史测试包 | [v22 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v22) |
+| V21 | 历史测试包 | [v21 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v21) |
+| V18 | 历史测试包 | [v18 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v18) |
 
-![胎压关闭](V34/images/off.png)
+V34 文件名为 `Liuguang_025C_V34_QEMU_ONLY.bin`，大小为 4,165,382 字节。
+
+```text
+SHA256
+96745D7E52592131271E78D61EAA6C39F46CFD36F3BC4BA584C112AA0D0C95EC
+```
+
+## 二、V34 更新内容
+
+- 新增「胎压显示」开关，默认开启。关闭后隐藏流光表盘底部的前后轮胎压与温度。
+- 保留原厂胎压异常报警和顶部指示灯。原厂设置页面仍采用自身的显示方式。
+- 支持保存显示偏好，重启后沿用选择。取消修改会保留原设置。
+- 沿用 V33 的 P 挡菜单展开与收起动画、随加速度变化的白条流动，以及随车速变化的白条数量。
+- 沿用充电页、原厂故障与通话提示、功率和速度双阈值红光，以及最高 100 kW 的功率阈值选项。
+
+### 操作方式
+
+进入原厂设置中的「设备信息」，按左键进入「仪表设置」，选择「胎压显示」。上下切换 ON / OFF，按下确认，返回取消。
+
+### 验证范围
+
+本次在模拟器中验证了默认显示、取消修改、确认隐藏、P 挡及行驶主页、重新开启和重启记忆。实际传感器、蓝牙、车型兼容性及全部故障组合仍需实车验证。60 FPS 为调度目标，实车稳定帧率尚未测量。
+
+## 三、V34 模拟器预览
+
+以下截图来自 V34 固件的模拟器帧缓冲。
+
+<p align="center">
+  <img src="V34/images/on.png" width="48%" alt="胎压显示开启" />
+  <img src="V34/images/off.png" width="48%" alt="胎压显示关闭" />
+</p>
+<p align="center">
+  <img src="V34/images/visible.png" width="48%" alt="开启胎压显示的 P 挡主页" />
+  <img src="V34/images/hidden.png" width="48%" alt="关闭胎压显示的 P 挡主页" />
+</p>
 
 ![行驶时隐藏胎压](V34/images/drive.png)
 
-当前公测版本：R1（流光 Liuguang）
-
-R 系列为正式公测版，已完成上车测试；V 系列为内部迭代更新版本，存在极高的不稳定性，不建议刷入。本项目基于官方固件包开发，但仍不能 100% 确保不会变砖，刷机前请自行评估风险。
-
-> [!CAUTION]
-> **R 系列为正式公测版，已完成上车测试；V 系列为内部迭代版本，极不稳定，不建议刷入。**
-> 本项目基于官方固件包开发，但仍不能 100% 确保不会变砖。刷写失败可能导致仪表无法启动，行驶中不要操作刷写或主题设置。模拟器画面中的车速、功率和故障为模拟输入；开关演示版不会控制车辆 ABS、TCS 或陡坡缓降。
-
-## 公测版（R 系列）
-
-### R1 · 流光 Liuguang
-
-流光是一套基于九号 025C 仪表系统制作的动态界面。R1 整合此前 V30 的功能与视觉效果，作为“流光”命名后的首个发布版本。主界面以车速为中心，将挡位、功率、胎压、温度、电量和续航集中呈现；行驶光轨、换挡颜色、红光与粒子共同反馈车辆状态，二级页面使用磨砂玻璃卡片承接信息。
-
-- 下载：[R1 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/R1)（`Liuguang_025C_R1_QEMU_ONLY.bin`）
-- SHA-256：`6664AE13552746F6056AD60F1FC49044AAD5937E141919CED60C9CE3A1ED303F`
-- 完整说明与截图：[public-beta 分支](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/tree/public-beta)
-> [!CAUTION]
-> **🔴 Mz330 等无背光、四路控制（包含自定义按键）的新款五寸仪表：请确保手上有可恢复的系统包后再尝试刷入；此类仪表作者无法进行实车测试。**
-
-
-R1 要点：
-
-- 车速与挡位居中显示，R、H 使用实心字母；左侧功率百分比与右侧实时 kW 分开呈现，能量回收绿色提示。
-- 急加速红光由功率、速度双阈值驱动（默认 2.65 kW / 20 km/h，可在仪表设置中调整），红光可透过磨砂卡片显示。
-- 二级页面：音乐（大字号歌词）、功率曲线、导航、消息与故障，均为磨砂玻璃卡片布局。
-- 仪表设置入口：原厂设置「设备信息」页按左键；主题可在流光 R1 与原厂之间切换。
-- 60 FPS 为调度目标，实车稳定帧率仍待测量；本包没有接入 ABS、TCS、陡坡缓降的车辆控制开关。
-
-![流光 R1 主界面](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/public-beta/images/home.png)
-
-![流光 R1 红光与粒子](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/public-beta/images/boost.png)
-
-![流光 R1 音乐](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/public-beta/images/music.png)
-
-## 测试包（V 系列，不建议刷入）
-
-以下 V 开头版本为测试包，保留下载仅供参考，**不建议刷入**，请使用上方 R 系列公测版。
-
-### 下载（测试包）
-
-- `Ninebot_025C_V22_40FPS_QEMU_ONLY.bin`：V22 测试包。
-- `Ninebot_025C_V21_Dashboard_QEMU_ONLY.bin`：V21 测试包（展示版）。
-- `Ninebot_025C_V21_DEMO_Dashboard_QEMU_ONLY.bin`：V21 测试包（独立开关演示版，仅用于模拟器；开关只改变本地显示，重启后重置，不控制车辆）。
-- `Ninebot_025C_V18_Dashboard_QEMU_ONLY.bin`：V18 测试包。
-
-以上 BIN 均未经实车刷写验证，文件名中的 QEMU_ONLY 表示模拟器用途。SHA-256 见仓库根目录 `SHA256.txt`，也可以直接在 Releases 页面下载。
+## 四、历史更新记录
 
 ### V22 更新内容
 
@@ -116,5 +111,3 @@ QEMU 中检查了挡位切换、功率与光轨、二级菜单、故障提示与
 界面设计参考 [MiOS 米系固件仓库](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware)，仓库作者为 ampm801031-ux。EVA 与 KTM 的设计参考来自该仓库。NTM 工具链由 [shaun071212-cell](https://github.com/shaun071212-cell/MiOS-NTM-Theme-Design) 开源。
 
 本项目的 025C 适配独立开发，未获得原作者对本测试包的验证或背书。
-
-
