@@ -1,11 +1,12 @@
 # V 系列历史版本
 
-现存 v2～v7、V9～V35 已逐版归档。V1、V8 缺少能确认身份的最终包，没有创建空发行版。v2～v7 是早期红色边缘实验编号，与后期完整主题的功能范围不同。
+现存 v2～v7、V9～V36 已逐版归档。V1、V8 缺少能确认身份的最终包，没有创建空发行版。v2～v7 是早期红色边缘实验编号，与后期完整主题的功能范围不同。
 
 所有版本使用预发行标记。表中日期来自原交付文件最后保存时间，时区为 UTC+8。GitHub 页面显示的是本次补档的发布或修改时间，不能当作历史开发日期。版本号用于迭代顺序，不按文件复制时间重命名。
 
 | 版本 | 历史文件时间（UTC+8） | 本版内容 | 发行与说明 |
 | :-- | :-- | :-- | :-- |
+| V36 | 2026-12-20 21:25:23 | 设置直调、音乐与分段能耗 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v36) · [更新说明](v36/README.md) |
 | V35 | 2026-12-20 16:16:22 | 音乐字号与中文歌词字距 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v35) · [逐版说明](v35/README.md) |
 | V34 | 2026-12-20 15:03:34 | 胎压显示开关 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v34) · [逐版说明](v34/README.md) |
 | V33 | 2026-12-20 14:43:01 | P 挡转场、加速度白条与高功率阈值 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v33) · [逐版说明](v33/README.md) |
