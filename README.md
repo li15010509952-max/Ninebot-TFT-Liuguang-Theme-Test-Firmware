@@ -98,3 +98,22 @@ QEMU 中检查了挡位切换、功率与光轨、二级菜单、故障提示与
 界面设计参考 [MiOS 米系固件仓库](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware)，仓库作者为 ampm801031-ux。EVA 与 KTM 的设计参考来自该仓库。NTM 工具链由 [shaun071212-cell](https://github.com/shaun071212-cell/MiOS-NTM-Theme-Design) 开源。
 
 本项目的 025C 适配独立开发，未获得原作者对本测试包的验证或背书。
+
+
+## 流光 V34 测试版
+
+**未经实车测试。** 仅针对 025C，刷写存在失败及显示异常风险。
+
+- 新增胎压显示开关，默认开启，支持重启记忆。关闭后隐藏前后轮胎压和温度，保留原厂告警和顶部指示灯。
+- 在设备信息 → 仪表设置 → 胎压显示中选择，按下确认。
+- 沿用充电动画、功率字体及原厂故障提示。
+
+[下载 V34 BIN](V34/Liuguang_025C_V34_QEMU_ONLY.bin) · [SHA256](V34/SHA256.txt)
+
+### V34 模拟器截图
+
+![胎压开启](V34/images/on.png)
+
+![胎压关闭](V34/images/off.png)
+
+![行驶时隐藏胎压](V34/images/drive.png)
