@@ -2,7 +2,7 @@
 
 > **流光 Liuguang · V 系列历史测试包**
 >
-> 当前最新内部迭代为 **V36**。历史 v2～v7、V9～V36 均提供逐版说明和校验文件。
+> 当前最新内部迭代为 **V37**。历史 v2～v7、V9～V37 均提供逐版说明和校验文件。
 
 > [!CAUTION]
 > **V 系列为预发行测试包，不建议直接用于日常骑行。** 现有模拟器记录不能证明全部车型、车辆控制、真实传感器和实际帧率已经验证。早期红光候选与超出分区预算的包只供离线归档。
@@ -12,7 +12,7 @@
 
 固件在各版 Release 的 **Assets** 中，全部标为 **Pre-release**。V10 的 Full / Slim 和 V21 的展示 / DEMO 按原文件名区分。
 
-- [最新 V36 发行页](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v36)
+- [最新 V37 发行页](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v37)
 - [全部版本与时间目录](history/README.md)
 - [全部 SHA256](history/SHA256SUMS.txt)
 
@@ -20,6 +20,7 @@
 
 | 版本 | 历史文件日期（UTC+8） | 本版内容 | 说明与下载 |
 | :-- | :-- | :-- | :-- |
+| V37 | 2026-12-21 | 百公里里程动画、切歌翻转与原厂提醒 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v37) · [更新说明](history/v37/README.md) |
 | V36 | 2026-12-20 | 设置直调、音乐与分段能耗 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v36) · [更新说明](history/v36/README.md) |
 | V35 | 2026-12-20 | 音乐字号与中文歌词字距 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v35) · [更新说明](history/v35/README.md) |
 | V34 | 2026-12-20 | 胎压显示开关 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v34) · [更新说明](history/v34/README.md) |
@@ -56,6 +57,10 @@
 | V2 | 2026-12-12 | 早期红光刷新实验 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v2) · [更新说明](history/v2/README.md) |
 
 ## 二、近期更新
+
+### V37 · 百公里里程动画、切歌翻转与原厂提醒
+
+修正设置方向，加入相反方向的切歌封面翻转、双行歌词与百公里庆祝。恢复底部提醒并核验代表性原厂告警。详见 [V37 更新说明与截图](history/v37/README.md)。
 
 ### V36 · 设置直调、音乐与分段能耗
 
