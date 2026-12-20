@@ -36,9 +36,9 @@ ec5c2481f90ef8757e78fee7861043846309e85babe5d17a2e3aa3d06df29e4e  Ninebot_025C_V
 
 画面来自当时对应构建的模拟器记录，使用模拟数据，不能推断实车帧率。
 
-![V28 模拟器画面](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/main/history/v28/images/preview-1.png)
+![V28 模拟器画面](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/internal-testing/history/v28/images/preview-1.png)
 
-![V28 模拟器画面](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/main/history/v28/images/preview-2.png)
+![V28 模拟器画面](https://raw.githubusercontent.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/internal-testing/history/v28/images/preview-2.png)
 
 
 设计参考 [ampm801031-ux 的米系固件仓库](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware)。独立适配未获得原作者对本测试包的验证或背书。
