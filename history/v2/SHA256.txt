@@ -1,0 +1,1 @@
+98eae9cade3d56ceebc32fd631ce8f2eb8ff06bdee676b381e6fc8799c9346ef  Ninebot_TFT_025C_red_edge_25ms_v2_candidate.bin

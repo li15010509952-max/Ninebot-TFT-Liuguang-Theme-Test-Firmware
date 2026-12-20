@@ -1,0 +1,1 @@
+5f444c08eeca8e21804bafcdb926d6b43778e01eaa852cce0bd8022b41840599  Ninebot_025C_V20_Dashboard_QEMU_ONLY.bin

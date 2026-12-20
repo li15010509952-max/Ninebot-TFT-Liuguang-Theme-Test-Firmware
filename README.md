@@ -1,110 +1,97 @@
 # 九号 TFT 流光主题仪表测试固件
 
-> **流光 Liuguang · V 系列测试固件**
+> **流光 Liuguang · V 系列历史测试包**
 >
-> 本分支用于 025C 仪表界面的内部迭代，当前版本为 **V34 预发行**。
+> 当前最新内部迭代为 **V35**。历史 v2～v7、V9～V35 均提供逐版说明和校验文件。
 
 > [!CAUTION]
-> **V34 未经实车测试，不建议直接用于日常骑行。** 截图来自运行对应固件的 QEMU 模拟器，输入数据为模拟值。刷写可能失败或出现显示异常，基于原厂固件也无法保证不会变砖。
-> Mz330 等无背光、四路控制的新款五寸仪表尚未完成适配验证，请先确认有可恢复的原厂系统包。
+> **V 系列为预发行测试包，不建议直接用于日常骑行。** 现有模拟器记录不能证明全部车型、车辆控制、真实传感器和实际帧率已经验证。早期红光候选与超出分区预算的包只供离线归档。
+> Mz330 等无背光、四路控制的新款五寸仪表仍缺少完整实车适配验证。刷写可能失败或出现显示异常，基于原厂固件无法保证不会变砖。
 
----
+## 一、下载与版本时间
 
-## 一、固件下载
+固件在各版 Release 的 **Assets** 中，全部标为 **Pre-release**。V10 的 Full / Slim 和 V21 的展示 / DEMO 按原文件名区分。
 
-V34 固件放在 GitHub Releases 的 **Assets** 中。
+- [最新 V35 发行页](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v35)
+- [全部版本与时间目录](history/README.md)
+- [全部 SHA256](history/SHA256SUMS.txt)
 
-| 版本 | 状态 | 文件与说明 |
-| :-- | :-- | :-- |
-| **V34** | **Pre-release · 未经实车测试** | [发行说明](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v34) · [下载 BIN](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/v34/Liuguang_025C_V34_QEMU_ONLY.bin) · [SHA256](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/v34/SHA256.txt) |
-| V22 | 历史测试包 | [v22 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v22) |
-| V21 | 历史测试包 | [v21 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v21) |
-| V18 | 历史测试包 | [v18 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v18) |
+**时间说明**　历史时间使用原交付文件的最后保存记录，统一为北京时间 UTC+8。GitHub 显示的发行或修改时间为本次补档时间。包内 ZIP 继承原厂日期，不能拿来判断主题开发时间。V1、V8 没有找到能确认身份的最终包，未创建空发行版。
 
-V34 文件名为 `Liuguang_025C_V34_QEMU_ONLY.bin`，大小为 4,165,382 字节。
+| 版本 | 历史文件日期（UTC+8） | 本版内容 | 说明与下载 |
+| :-- | :-- | :-- | :-- |
+| V35 | 2026-12-20 | 音乐字号与中文歌词字距 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v35) · [更新说明](history/v35/README.md) |
+| V34 | 2026-12-20 | 胎压显示开关 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v34) · [更新说明](history/v34/README.md) |
+| V33 | 2026-12-20 | P 挡转场、加速度白条与高功率阈值 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v33) · [更新说明](history/v33/README.md) |
+| V32 | 2026-12-20 | 流光充电页与 ABS 去重 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v32) · [更新说明](history/v32/README.md) |
+| V31 | 2026-12-20 | 故障与通话叠加、H 挡补读 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v31) · [更新说明](history/v31/README.md) |
+| V30 | 2026-12-19 | 磨砂菜单与音量符号 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v30) · [更新说明](history/v30/README.md) |
+| V29 | 2026-12-19 | 音乐按键与清晰 R/H 字形 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v29) · [更新说明](history/v29/README.md) |
+| V28 | 2026-12-19 | 设备信息入口与低速平滑 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v28) · [更新说明](history/v28/README.md) |
+| V27 | 2026-12-19 | 速度与功率双阈值 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v27) · [更新说明](history/v27/README.md) |
+| V26 | 2026-12-19 | 60 Hz 调度与故障返回修复 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v26) · [更新说明](history/v26/README.md) |
+| V25 | 2026-12-19 | 功率百分比绑定阈值 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v25) · [更新说明](history/v25/README.md) |
+| V24 | 2026-12-19 | 15 kW 阈值与原厂切换 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v24) · [更新说明](history/v24/README.md) |
+| V23 | 2026-12-19 | 精简第三方主题与功率阈值 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v23) · [更新说明](history/v23/README.md) |
+| V22 | 2026-12-19 | 40 Hz 调度候选 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v22) · [更新说明](history/v22/README.md) |
+| V21 | 2026-12-18 | 展示版与独立开关演示版 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v21) · [更新说明](history/v21/README.md) |
+| V20 | 2026-12-18 | 换挡与二级菜单动画 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v20) · [更新说明](history/v20/README.md) |
+| V19 | 2026-12-18 | R/H、巡航与音乐操作 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v19) · [更新说明](history/v19/README.md) |
+| V18 | 2026-12-18 | 导航范围与底部显示细节 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v18) · [更新说明](history/v18/README.md) |
+| V17 | 2026-12-18 | 原厂状态栏接入 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v17) · [更新说明](history/v17/README.md) |
+| V16 | 2026-12-18 | 电量条、隧道与 P 挡视觉 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v16) · [更新说明](history/v16/README.md) |
+| V15 | 2026-12-17 | 菜单隔离、主题记忆与音乐数据 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v15) · [更新说明](history/v15/README.md) |
+| V14 | 2026-12-17 | 胎压、自检与视频动效细节 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v14) · [更新说明](history/v14/README.md) |
+| V13 | 2026-12-17 | 显示刷新与绘制接管重构 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v13) · [更新说明](history/v13/README.md) |
+| V12 | 2026-12-17 | 缩小 XIP 与三主题候选 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v12) · [更新说明](history/v12/README.md) |
+| V11 | 2026-12-16 | 三主题集成候选 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v11) · [更新说明](history/v11/README.md) |
+| V10 | 2026-12-13 / 2026-12-14 | 完整与精简模拟器版 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v10) · [更新说明](history/v10/README.md) |
+| V9 | 2026-12-13 | 全屏定制界面基线 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v9) · [更新说明](history/v9/README.md) |
+| V7 | 2026-12-13 | 早期光线与分层叠加 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v7) · [更新说明](history/v7/README.md) |
+| V6 | 2026-12-12 | 宽光带实验 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v6) · [更新说明](history/v6/README.md) |
+| V5 | 2026-12-12 | 快速刷新间隔实验 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v5) · [更新说明](history/v5/README.md) |
+| V4 | 2026-12-12 | 点击穿透与车速诊断实验 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v4) · [更新说明](history/v4/README.md) |
+| V3 | 2026-12-12 | 早期红光与点击穿透实验 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v3) · [更新说明](history/v3/README.md) |
+| V2 | 2026-12-12 | 早期红光刷新实验 | [Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v2) · [更新说明](history/v2/README.md) |
 
-```text
-SHA256
-96745D7E52592131271E78D61EAA6C39F46CFD36F3BC4BA584C112AA0D0C95EC
-```
+## 二、近期更新
 
-## 二、V34 更新内容
+### V35 · 音乐字号与歌词字距
 
-- 新增「胎压显示」开关，默认开启。关闭后隐藏流光表盘底部的前后轮胎压与温度。
-- 保留原厂胎压异常报警和顶部指示灯。原厂设置页面仍采用自身的显示方式。
-- 支持保存显示偏好，重启后沿用选择。取消修改会保留原设置。
-- 沿用 V33 的 P 挡菜单展开与收起动画、随加速度变化的白条流动，以及随车速变化的白条数量。
-- 沿用充电页、原厂故障与通话提示、功率和速度双阈值红光，以及最高 100 kW 的功率阈值选项。
+- 歌名、歌手和歌词采用分级字号，调整文字垂直位置。
+- 修复放大后的中文字距，避免重叠，保留歌词换行过渡。
+- 手机传入的问号无法由仪表恢复成原字符。
 
-### 操作方式
+### V34 · 胎压显示开关
 
-进入原厂设置中的「设备信息」，按左键进入「仪表设置」，选择「胎压显示」。上下切换 ON / OFF，按下确认，返回取消。
+- 在设备信息 → 仪表设置加入胎压显示选项，默认开启。
+- 关闭后隐藏前后轮胎压和温度，保留原厂报警与顶部指示灯。
+- 支持取消、重新开启及重启记忆。
 
-### 验证范围
+### V33 · P 挡转场与加速度白条
 
-本次在模拟器中验证了默认显示、取消修改、确认隐藏、P 挡及行驶主页、重新开启和重启记忆。实际传感器、蓝牙、车型兼容性及全部故障组合仍需实车验证。60 FPS 为调度目标，实车稳定帧率尚未测量。
+- P 挡加入二级菜单展开、收起动画。
+- 白条数量随车速变化，流速随加速度变化，匀速后平滑回落。
+- 红光功率阈值最高扩展到 100 kW，增加 25 km/h 超速提示开关，保持真实车速读数。
 
-## 三、V34 模拟器预览
+## 三、对应版本的模拟器画面
 
-以下截图来自 V34 固件的模拟器帧缓冲。
+画面来自各版当时的模拟器记录，使用模拟数据，不能据此推断实车帧率。
 
 <p align="center">
-  <img src="V34/images/on.png" width="48%" alt="胎压显示开启" />
-  <img src="V34/images/off.png" width="48%" alt="胎压显示关闭" />
+  <img src="history/v35/images/preview-1.png" width="48%" alt="V35 音乐信息" />
+  <img src="history/v35/images/preview-2.png" width="48%" alt="V35 歌词" />
 </p>
 <p align="center">
-  <img src="V34/images/visible.png" width="48%" alt="开启胎压显示的 P 挡主页" />
-  <img src="V34/images/hidden.png" width="48%" alt="关闭胎压显示的 P 挡主页" />
+  <img src="history/v34/images/preview-1.png" width="48%" alt="V34 胎压显示设置" />
+  <img src="history/v34/images/preview-2.png" width="48%" alt="V34 隐藏胎压后的主页" />
 </p>
 
-![行驶时隐藏胎压](V34/images/drive.png)
+## 四、归档与验证范围
 
-## 四、历史更新记录
+本次按原字节归档现存固件，核对 SHA256，并检查可直接读取的 ZIP 容器 CRC。逐版变化从保留源码、交接记录和当时的模拟器资料整理，没有重新运行全部历史功能测试，也没有把后续修复写成旧版已具备的功能。逐版说明列出了已知限制和仍需实车验证的部分。
 
-### V22 更新内容
-
-- 在 V21 版本的基础上大幅增加刷新率。
-
-### V21 更新内容
-
-- 挡位切换时，旧字母虚化下滑，新字母从侧边进入。速度白条短暂跟随挡位颜色变化，修正 F 字号。
-- 二级菜单增加展开与收起动画。歌词字号增大，音乐页左右操作用于切歌，音量调整提供界面反馈。
-- 显示 R、H 挡及定速巡航提示，原先氮气百分比区域改为功率百分比。
-- 视频版保留原厂顶栏显示路径，处理故障提示重复显示和导航投屏退出问题。
-- 优化光轨和隧道绘制。此前离线 ARM 基准中，普通和高功率场景渲染耗时分别下降约 18% 和 13%。实车帧率尚未测量。
-- V21 提供独立的开关界面演示版。对照 025C 和 MiOS 2.5.15，已找到 ABS、TCS、陡坡缓降状态读取引用；尚未确认车辆控制写入、限制条件和回读流程。MiOS NTM 手册说明主题可绘制设置页面，设置交互由宿主固件处理，不能据此认定 025C 已接入控制接口。
-- 后期作者会尽可能尝试加入正确并且有效、经过实测的 ABS 等控制开关。
-
-### V21 模拟器实录
-
-**画面来自模拟器模拟，可能与实际有些不同，请以实际为准。**
-
-GIF 从 V21 展示版模拟器帧缓冲连续采样，保留采样帧顺序和近似显示时长，未绘制补间帧。模拟器运行速度、采样频率和 GIF 调色会影响观看效果，不能据此推断实车帧率。
-
-#### 挡位切换
-![挡位切换](demos/01-gear-shift.gif)
-
-#### 功率与光轨
-![功率与光轨](demos/02-power-lighttrail.gif)
-
-#### 二级菜单展开
-![二级菜单展开](demos/03-submenu.gif)
-
-#### 故障提示与详情
-![故障提示与详情](demos/04-fault.gif)
-
-#### 主题切换
-![主题切换](demos/05-theme-switch.gif)
-
-### V21 验证范围
-
-QEMU 中检查了挡位切换、功率与光轨、二级菜单、故障提示与详情、主题切换。实车刷写、实际导航视频流、全部故障、性能及车辆控制均未验证。
-
-### V18
-
-- `Ninebot_025C_V18_Dashboard_QEMU_ONLY.bin`（仓库根目录及 [v18 Release](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/v18) 均可下载，SHA-256 `4F74AB790A8FA8EE6B1D60A1400F87C1FC64B69E4ACF1F33135BEB269993F661`）
-- V18 的模拟器截图在 `screenshots/` 文件夹。
-- V18 刷入 M395C MAX 上，系统正常开机，但有不少的 bug，建议您更新至最新版本。
+V21 的 DEMO 开关只改变本地界面，不控制车辆 ABS、TCS 或陡坡缓降。V9～V11 的大体积历史包另有容量限制，请阅读对应版本说明。
 
 ## 参考与致谢
 
