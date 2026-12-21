@@ -2,7 +2,7 @@
 
 R2 基于 V39，沿用 025C 2.5.12。相比 R1，新增流光充电页、Trip 行程栏、每公里能耗曲线、整百公里纪念动画，以及 25 km/h 显示上限和胎压显示开关。
 
-**[R2 预发行页](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/r2) · [固件 BIN](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_025C_R2_QEMU_ONLY.bin) · [SHA-256](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/SHA256.txt) · [完整 ZIP](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_R2_GitHub.zip) · [模拟器实录](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_R2_QEMU_60fps.mp4)**
+**[R2 发行页](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/r2) · [固件 BIN](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_025C_R2_QEMU_ONLY.bin) · [SHA-256](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/SHA256.txt) · [完整 ZIP](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_R2_GitHub.zip) · [模拟器实录](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_R2_QEMU_60fps.mp4)**
 
 [下载离线图文对照](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2/Liuguang_R1_to_R2.html) · [查看 R1 原版说明与下载](README_R1.md)
 
