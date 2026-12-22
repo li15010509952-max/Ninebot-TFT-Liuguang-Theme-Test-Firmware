@@ -1,4 +1,12 @@
-# 流光 Liuguang · R2 公测版
+# 流光 Liuguang · 公测频道
+
+## 最新公测版 R2.1
+
+适配 Mz330 等新款 5 寸仪表的挡位显示（QEMU 模拟验证，实车待验证）。
+
+[R2.1 发行页](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/tag/r2.1) · [固件 BIN](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2.1/Liuguang_025C_R2.1_QEMU_ONLY.bin) · [SHA-256](https://github.com/li15010509952-max/Ninebot-TFT-Liuguang-Theme-Test-Firmware/releases/download/r2.1/SHA256.txt)
+
+## R2 版本介绍
 
 R2 基于 V39，沿用 025C 2.5.12。相比 R1，新增流光充电页、Trip 行程栏、每公里能耗曲线、整百公里纪念动画，以及 25 km/h 显示上限和胎压显示开关。
 
